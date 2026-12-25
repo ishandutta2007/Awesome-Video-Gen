@@ -38,6 +38,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Argil](https://www.argil.ai/)** | **YC** (S24) | Leading AI video agent for creators and brands. Clone yourself with 1 min voice/photo. Agentic workflow: idea/article → auto-script → polished video. | Starts at $39/mo | 3 mins/mo | $6M |
 | **[Vidnoz](https://www.vidnoz.com/)** | None | Best free-tier AI video generator. 1,900+ avatars and 2,800+ templates. Fully automated workflow from prompt to output. | Starts at ~$14/mo | ~3 mins/day | $1.3M |
 | **[Zoice](https://zoice.com/)** | None | Top Argil alternative focused on hyper-stable AI avatars and social media videos. Strong motion consistency and facial accuracy. | Starts at $7.99/mo | 50 credits/day | $0.5M |
+| **[Seeli.ai](https://seeli.ai/)** | None | No-prompt AI video agent & multi-model studio: 0-credit script/storyboard planning, character face & voice lock, single-shot fixes, Seedance 2.6/2.6 Flash & HappyWan 45s. | $19.90 for 1,500 one-time non-expiring credits (no subscription) | 100 free starter credits | Indie |
 
 ### Advanced & Creative Video Agents
 
